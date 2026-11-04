@@ -142,7 +142,7 @@ Use it in your desktop AI ides like Claude Codex, ChatGPT desktop, Google Antigr
 ### [TeeChart Java](https://www.steema.com/product/java)
 <dl><dd>
   <ul>
-    <li><a href="https://github.com/Steema/TeeChart-JAVA-Samples">Examples</a></li>
+    <li><a href="https://github.com/Steema/TeeChartJava">Sources and examples</a></li>
   </ul>
 </dd></dl>
 
