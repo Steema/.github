@@ -7,6 +7,15 @@
   </picture>
 </div>
 
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/9c1ee428-dd55-4eed-84e8-0b447103dcbd" />
+
+## [TeeChart MCP Server for Desktop AI agents](https://github.com/Steema/TeeChart-MCP-Server)
+
+Use it in your desktop AI ides like Claude Codex, ChatGPT desktop, Google Antigravity, OpenCode AI agent, etc.
+
+---
+
+
 <img width="48" height="48" alt="Embarcadero RAD Studio Delphi logo" src="https://github.com/user-attachments/assets/99556de1-887b-4b53-8a55-601f62a01775" />
 
 ## [TeeChart for RAD Studio Delphi / C++ Builder](https://www.steema.com/product/vcl)
@@ -61,7 +70,7 @@
 
 ##
 
-<img src="https://www.r-project.org/logo/Rlogo.svg" width="60" alt="R Language logo">
+<img width="72" height="56" alt="image" src="https://github.com/user-attachments/assets/7577e1b0-4d60-45c0-bb17-4f2c64d698c8" />
 
 ## [TeeChart for R Language / RStudio](https://github.com/Steema/TeeChart-for-R)  
 
@@ -76,6 +85,12 @@
 <img width="144" height="144" alt="image" src="https://github.com/user-attachments/assets/0998a9fa-f9c5-4276-afd2-abf8d53e5236" />
 
 ## [TeeChart crate for Rust language](https://github.com/Steema/TeeChart-for-Rust)  
+
+##
+
+<img width="106" height="93" alt="image" src="https://github.com/user-attachments/assets/25c7c03b-a8f3-45e7-b976-2bbdee49065d" />
+
+## [TeeChart for GO language](https://github.com/Steema/TeeChart-for-Go)  
 
 ---
 
