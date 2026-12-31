@@ -123,6 +123,8 @@ Use it in your desktop AI ides like Claude Codex, ChatGPT desktop, Google Antigr
 
 ## [TeeBI VCL/FMX](https://github.com/Steema/TeeBI)
 
+[TeeBI-SQL standalone engine](https://github.com/davidberneda/TeeBI-SQL)
+
 ---
 
 ## Other
